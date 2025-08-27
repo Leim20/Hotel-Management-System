@@ -1,0 +1,5 @@
+staff001 staffpass001
+staff002 staffpass002
+manager123 managerpass
+receptionist1 reception123
+housekeeping1 house123

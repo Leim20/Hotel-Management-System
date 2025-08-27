@@ -1,0 +1,5 @@
+guest001 guestpass1
+guest002 guestpass2
+visitor123 visitpass
+tourist1 tourist123
+browser1 browse123
